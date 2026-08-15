@@ -1,0 +1,67 @@
+/* 全体レイアウト */
+body { 
+    background-color: #002d20; 
+    background-image: radial-gradient(circle, #004d40 0%, #002d20 100%);
+    color: white; 
+    font-family: 'Times New Roman', serif; 
+    margin: 0; 
+    display: flex; 
+    height: 100vh; /* 画面の高さを固定 */
+    width: 100vw;
+    overflow: hidden; /* スクロールバーを消す */
+}
+
+/* サイドバー */
+nav {
+    width: 240px;
+    background: rgba(0, 0, 0, 0.85);
+    border-right: 1px solid #c5a059;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.nav-logo {
+    padding: 15px;
+    text-align: center;
+    font-size: 1.1em;
+    color: #c5a059;
+    letter-spacing: 2px;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+}
+
+.player-status {
+    padding: 15px;
+    background: rgba(197, 160, 89, 0.05);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+}
+
+.status-label { font-size: 0.6em; color: #c5a059; letter-spacing: 1px; }
+.status-value { font-size: 1em; margin-top: 2px; }
+.status-value.highlight { color: #fcf6ba; font-weight: bold; }
+
+.nav-links { flex-grow: 1; padding: 10px 0; }
+.nav-links a {
+    display: block;
+    padding: 10px 25px;
+    color: #b2dfdb;
+    text-decoration: none;
+    font-size: 0.85em;
+    transition: 0.2s;
+}
+.nav-links a:hover, .nav-links a.active {
+    background: rgba(197, 160, 89, 0.1);
+    color: #fcf6ba;
+    padding-left: 30px;
+}
+.nav-links a.active { border-left: 3px solid #c5a059; }
+
+/* メインエリア */
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* 上下中央揃え */
+    align-items: center;
+    padding: 20px;
+}
